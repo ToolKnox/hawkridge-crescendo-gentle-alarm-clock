@@ -1,0 +1,670 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/javiser/crescendo-clock",
+ "commit": "95b9399463e7f4fef2de6b1e1ba17b72ff5a76f2",
+ "tree": "ac5d0f45da6a7343f0f3f5d7e348cefb516899b0",
+ "commit_date": "2026-06-23T20:05:04Z",
+ "files": [
+  {
+   "path": ".gitignore",
+   "bytes": 48,
+   "git_blob_sha": "2f2b22c7a8ca39f2903490361eaf7316451cec2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fd75d3b80624427d092266f39b18ed0f5749c60e667d7838b26e23d200d7115a"
+  },
+  {
+   "path": "CMakeLists.txt",
+   "bytes": 114,
+   "git_blob_sha": "614321974af357d2d2687f8a3dce4396d3725421",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e44659b0ededcc64e97ff94cae14db8c03dcf92751a81b24996d33fbb22a7382"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1064,
+   "git_blob_sha": "03bfb9f44e5505d1cffb0f2a37733b4faa8be2d0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "099da3a4a52a6696bd3eaf34ed06540857b2bd6c02e27ab0d91aea6dbf9293b2"
+  },
+  {
+   "path": "README.md",
+   "bytes": 9500,
+   "git_blob_sha": "95a9a3c2d0db575acf4d9a72ad6f975bb3d08dda",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c8107a2a5e2e37dfecb75cfe78a7a666167548da57007924aa1fcf08517f0cec"
+  },
+  {
+   "path": "fonts/Antonio-Light.ttf",
+   "bytes": 37500,
+   "git_blob_sha": "d838674207daae0aa6343f56d338e24130311b97",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "03fa6b8ad318483e2342efd184d729673e21274e2a253ce94cc3644545a0820b"
+  },
+  {
+   "path": "fonts/Antonio-Regular.ttf",
+   "bytes": 41172,
+   "git_blob_sha": "b28573c9517952ad1f7b8aa6774802ee45bf4f58",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bbb210497be24d69ecfd972a8629ca82c860e9af9b59af9a08ccf4fe723034d4"
+  },
+  {
+   "path": "fonts/Antonio-SemiBold.ttf",
+   "bytes": 40440,
+   "git_blob_sha": "67c948ce08cbb0f67312b891e40528b9c495b912",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ca8ddb36dedee22e634ce83b0524a0d7402cf10477de094c397c65a280975bfe"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 2209,
+   "git_blob_sha": "798cfd6d7790eaf0b1f55f58e3c1cf0f0166b017",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "177f745e2fc9468c807230b7f21681a5181a0e0cf62f252b305d72b8ecfa3e2b"
+  },
+  {
+   "path": "fonts/symbols/alarm-bell.svg",
+   "bytes": 511,
+   "git_blob_sha": "22977e437153184261fbff4cf619f1fee072e6ae",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8b2b2b181839b5d9965b87e798fe76ea53bbf0d75c1ad6837f1c2c78336e3196"
+  },
+  {
+   "path": "fonts/symbols/alarm-off.svg",
+   "bytes": 585,
+   "git_blob_sha": "141bdeefc6a1691c69fd54ec20d9e20efce87acc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3cd89c27029110ceab31c700933dd9d53f615b9d88e3b26fc93afd2a5c3811e5"
+  },
+  {
+   "path": "fonts/symbols/alarm-snooze.svg",
+   "bytes": 357,
+   "git_blob_sha": "af963b3cedf480e13fde736e6b91cf814164accb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0946442bca29003c7fcef16d9941a29a85f9865b4e6ef024a6edf4e506528326"
+  },
+  {
+   "path": "fonts/symbols/alarm.svg",
+   "bytes": 358,
+   "git_blob_sha": "a8c98ec46af03ecaa590c5a7ef71c60c7a773bff",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3661059fd761cd792e96f4f7a4ed3fb61b5c0f11a852fe40939c3a50cf8fe4f5"
+  },
+  {
+   "path": "fonts/symbols/bed-clock.svg",
+   "bytes": 393,
+   "git_blob_sha": "dd5267cab17bc4701e046de4cc44b4298777fe7d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cb30eac41ee9a8a45caaeaad456610885b63048c067bb8a15bde03ec3117c7ea"
+  },
+  {
+   "path": "fonts/symbols/home-automation.svg",
+   "bytes": 552,
+   "git_blob_sha": "9617435b561e5d24b2096546f282235fc4c6ed6c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "85648a5960e481c893850d397d31887c42783f2d71a2137beb02f5cef6ecccf2"
+  },
+  {
+   "path": "fonts/symbols/home-off.svg",
+   "bytes": 218,
+   "git_blob_sha": "f49ae69cd672d1bfa54b643f521db0bce1234fb3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b86a1c78642f34af2f1b6b47aec52bea35398b699acbc55c9a96b32348409f51"
+  },
+  {
+   "path": "fonts/symbols/volume-off.svg",
+   "bytes": 471,
+   "git_blob_sha": "df6af95f88c7bf8033a9c22e7495f60b04b02a68",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f54d7e66075ce4c14486da720a34fd472a2285e27a024c159fdff024d87f6e2b"
+  },
+  {
+   "path": "fonts/symbols/wifi-cog.svg",
+   "bytes": 1207,
+   "git_blob_sha": "fbdd80898f600f1a1c7af0186dd54eee7cd9b41c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2dc7b9df939b2afa994ef266f38a95eef06912107214d542447de418e7461fce"
+  },
+  {
+   "path": "fonts/symbols/wifi-off.svg",
+   "bytes": 547,
+   "git_blob_sha": "f97e37c58b65f293dc57536adb1cd75c59fb1588",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1bf3bf8bbf7b7c364597225690eb9a16f96b98657f65fc37bf7ef07aa98e9f16"
+  },
+  {
+   "path": "fonts/symbols/wifi.svg",
+   "bytes": 393,
+   "git_blob_sha": "bbfce4d156ba6308bf18528208215835a53d0b74",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ce61df136103820dfe30e6618040ec220edf252ab3d0c8d13d4068ad67d4c0c9"
+  },
+  {
+   "path": "hardware/3D/case.f3z",
+   "bytes": 340617,
+   "git_blob_sha": "6e08bbbcb0f69f7f61d8b3a54af74ebe68213c46",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e9dc6b00793e3bc19e6b0d91585456951f88dd22460c5c7aaaed045e753a7919"
+  },
+  {
+   "path": "hardware/3D/case.png",
+   "bytes": 359836,
+   "git_blob_sha": "1cfd8c91ceb52e08e06ec92bddf83ca367fd084c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2dba3bebdee2fb146ed5a0f5a9acbcffb03f43fc3f154920f31365f6a0c7e8fa"
+  },
+  {
+   "path": "hardware/3D/case.step",
+   "bytes": 113742,
+   "git_blob_sha": "0d051f1b5f9789f11ccbfdf823f6a6fc6e84c3f9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e76be22e8fb72de55d3e5700758f1873c7c0753ae6b5549e9a9bb51c87cb0a40"
+  },
+  {
+   "path": "hardware/3D/case.stl",
+   "bytes": 282484,
+   "git_blob_sha": "d7b2d2eff39975f6e97442b2a4819ca328afc989",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d34a9b95dd10b0b15f2a4db4f4043c32b110b40eaca8ef51dcbd287fe1f49440"
+  },
+  {
+   "path": "hardware/3D/knurled_button.f3z",
+   "bytes": 4312880,
+   "git_blob_sha": "495ccfdb7d8fe51deef07d57d1c18e8d9d69e5e9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fb2e4e67e23a2ebe3fc92fb3de4e38bad814e1958bdad2e3c2110d8fde55fe5d"
+  },
+  {
+   "path": "hardware/3D/knurled_button.png",
+   "bytes": 297730,
+   "git_blob_sha": "e9a857b082258544802cde8326e0843b21f1b566",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "356310e0744e88321a9174b9734c91064bbdac800374ab973372c3772fab92bc"
+  },
+  {
+   "path": "hardware/3D/knurled_button.step",
+   "bytes": 5748868,
+   "git_blob_sha": "8c7c44dc14f5b6467f9dc81d5783cade5541b1cb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "241874d8c3d9d51eee8210a60e4d5b68b343924a0ba37e401fb52419713440dc"
+  },
+  {
+   "path": "hardware/3D/knurled_button.stl",
+   "bytes": 875384,
+   "git_blob_sha": "0137ecfecbd70f86bd5e1c4a762735a5776509eb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "620b66e4f0aaf477f62174ab8f51fd30ad27a86ce1b4e301e8c5d45c146a9178"
+  },
+  {
+   "path": "hardware/3D/knurled_button_new.step",
+   "bytes": 4443807,
+   "git_blob_sha": "e10b216060a7abc358e1292c5cf2aba3cbf21a02",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a98f30012b04ab0c9ed23f54536e6a6f1f04a521ae1949726841abefac9b275"
+  },
+  {
+   "path": "hardware/3D/rear_cover.png",
+   "bytes": 252693,
+   "git_blob_sha": "74a28826911a7b02554c71de36e89ed7a3c8669c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e5cc270c14529893e71b5c3c499bfcd94615efa215502d16cdf9a491b586255"
+  },
+  {
+   "path": "hardware/3D/rear_cover.step",
+   "bytes": 81660,
+   "git_blob_sha": "e9fd0ce70fd1ac72228a3a46e04ebcdd3723b713",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4b60ae038d7d6ff8d07b3d64cabfa526f5714c9b0fc2683f207b91acee65bb8d"
+  },
+  {
+   "path": "hardware/3D/rear_cover.stl",
+   "bytes": 84884,
+   "git_blob_sha": "ea6322a5750c36568b4a066e40458b26079d9ae0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "10319d52d11836c5b156407eedba1e5a6285917886e2e59dd06e0669bb950d3b"
+  },
+  {
+   "path": "hardware/3D/rear_cover_new.step",
+   "bytes": 1204616,
+   "git_blob_sha": "87fdb9d86ab2e6e8756edd5cb5001d7e86c821fa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c76065b28a464b0ad8abcd2fbd15ca9235917df2d03d3d71c2870ffffe5c3941"
+  },
+  {
+   "path": "hardware/PCB/Gerber_PCB_Crescendo_Clock_Board_rev2.0.zip",
+   "bytes": 16204,
+   "git_blob_sha": "e94e0ff8a9baaab1dd7a68b54f4761ba6d3ea878",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a996d1bf1b17ffd0ba9edae91de72212243304a09ad1252e3e85ed9fc52ea63e"
+  },
+  {
+   "path": "hardware/README.md",
+   "bytes": 7176,
+   "git_blob_sha": "72acb95a6f8744e255d9e5e0ba4856f901f62250",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef5d7b22b3b0cbfaaa0878166c9df87b7c2ef2620dc464b5ded16039f5d0e323"
+  },
+  {
+   "path": "hardware/pictures/PCB_design.png",
+   "bytes": 121203,
+   "git_blob_sha": "c1f2303b19be9125b293fa07190ec9c7ba9f2550",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8218b658353c4df9dcc02b4fb67dab6f4b2ab7f90b6a8ceed919aee7ff2e64e5"
+  },
+  {
+   "path": "hardware/pictures/antenna.jpg",
+   "bytes": 187373,
+   "git_blob_sha": "b561b717d95cbbd6d2a0d27d68008f02df2a108a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "402f4acc69e37d66fcc5e0dcbcb009731aa2d37c76ca85ebeb18b3d9fac26f63"
+  },
+  {
+   "path": "hardware/pictures/board.jpg",
+   "bytes": 104275,
+   "git_blob_sha": "f5a992d916f80b2eb61d671120d0599df00a367e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "496d496e0afb7245246d4ece3cdbe5a405bd1c92a0207215df5dd2ecf213490f"
+  },
+  {
+   "path": "hardware/pictures/board_backside_populated.jpg",
+   "bytes": 176102,
+   "git_blob_sha": "9be860c5660fe1f07e029160fe015dbedf490fd7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2472609c711fe8861f0ad24c1885fb9b18e68aafd001efb2d4bebdcec96bd03f"
+  },
+  {
+   "path": "hardware/pictures/board_in_case.jpg",
+   "bytes": 231971,
+   "git_blob_sha": "6493a075bb73f9758ce551d9b61a24fdca5b4329",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "40829f20279b39a3ed40297024610768957482a3bcaada4b4d7fa9611d9fe168"
+  },
+  {
+   "path": "hardware/pictures/board_preview.png",
+   "bytes": 34831,
+   "git_blob_sha": "5791b9d08dab4103debbfe995afd5ba0e2f541e0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "da4c44cb9077af0e365106a092d2633b2f78576d42adc8fc3ad38f26388e6d1f"
+  },
+  {
+   "path": "hardware/pictures/board_sanity_check.jpg",
+   "bytes": 285122,
+   "git_blob_sha": "9a8650f474d98fc8f851261450860f37eb6548af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3f0f7ee170e5904ca7d9181c42182ba382177ea95c5c1e2c0ecdf422eac257cb"
+  },
+  {
+   "path": "hardware/pictures/board_trimmed_pins.jpg",
+   "bytes": 126670,
+   "git_blob_sha": "7310f37c93e2fe79ecf3db58f38c69cf37a869db",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5f0f80d147c09fefdeb1b25507cc3b84127c481fefc651447461797da9b72b60"
+  },
+  {
+   "path": "hardware/pictures/case_slicing.png",
+   "bytes": 753583,
+   "git_blob_sha": "c1b1a844967335073886b17f277f6a4504b7eaa3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3ef294f5e89438fcc245b2508844d37447cf424bba117e24a3f225e2986aecc5"
+  },
+  {
+   "path": "hardware/pictures/clock_inside.jpg",
+   "bytes": 331414,
+   "git_blob_sha": "3063c8a509750001e6922c5d2bf3c80e02018244",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "84c6145eb908be45c06088addf0dd5ec091d08479014f7552063bedf90d621a3"
+  },
+  {
+   "path": "hardware/pictures/display_backside.jpg",
+   "bytes": 105622,
+   "git_blob_sha": "ece872e0852679e3a05ef8668085ff605b809a9b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7347f1ea8a9bdd3389a1d6ae316fadc313f149807b4b5ad608920359e26aef12"
+  },
+  {
+   "path": "hardware/pictures/display_pins_soldered.jpg",
+   "bytes": 96603,
+   "git_blob_sha": "28391ef11e22745a558fed0942be55ddb8778632",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef0bc27cf861634fd63d9f50a00c646d52a58b60b7875b48ec43893dcbcc73c5"
+  },
+  {
+   "path": "hardware/pictures/display_pins_soldering.jpg",
+   "bytes": 189167,
+   "git_blob_sha": "d0e5c4bdb7b251cd53cd2ead202c57e434dfcdfa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b54af95462372b87a7088869afc6d0135f9d1ab680bcf687cba6d8ad75c89244"
+  },
+  {
+   "path": "hardware/pictures/display_pins_soldering_preparation.jpg",
+   "bytes": 142056,
+   "git_blob_sha": "feddf6e4c0fe5eba71d636a169bb709c91f3cb36",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "64a3dd4816b723d01fcd349bcefd6cddd2768f0133b1322fd320e383afb206aa"
+  },
+  {
+   "path": "hardware/pictures/display_removed_connector.jpg",
+   "bytes": 98292,
+   "git_blob_sha": "643dcf3a120ff49e056b1f0f3ccd4084f7d12667",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c94ff149154b7c726441a7603ce1d801f8b75ec2dee180010961124f697dfbee"
+  },
+  {
+   "path": "hardware/pictures/light_sensor.jpg",
+   "bytes": 125020,
+   "git_blob_sha": "f66d60273a37bd0f7303f6cc1bbc49ff4852e4f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7c25d35c9b2cdab088e484824b5fc1de53563b18ef3edc989ed9222865ee209e"
+  },
+  {
+   "path": "hardware/pictures/rear_alternative_speaker.jpg",
+   "bytes": 3224647,
+   "git_blob_sha": "bb3d253b7e2ac4508be765ca67943ad5bbb1a4d0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "59c87a68ca0216adc6502312832ea73c3e9967835e50a30442470dcc8416d1e8"
+  },
+  {
+   "path": "hardware/pictures/rotary_encoder_cable.jpg",
+   "bytes": 240555,
+   "git_blob_sha": "307f3b4a39c9c3b70e6c29a2b63eee3c64fa7b35",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "202bc452de9905dac3d45ff0323044d24a3a7c7b2b7bde86c0036a79020f0e87"
+  },
+  {
+   "path": "hardware/pictures/rotary_encoder_mounting.jpg",
+   "bytes": 152007,
+   "git_blob_sha": "87ddcd6715b1417b021483139eb8aea716842010",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "599e9ebc9bc909c7b821523d6b89290e3a4d92dc89926a2c88f8870ac369a865"
+  },
+  {
+   "path": "hardware/pictures/schematic.png",
+   "bytes": 65551,
+   "git_blob_sha": "34e810062d49a5d6c0c0e98b616a17e51cef1793",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6f720df0bf7f2186f79c1407bdad3d0055d8dee91fbf351703d8e4a6376c912c"
+  },
+  {
+   "path": "hardware/pictures/side_view.jpg",
+   "bytes": 60654,
+   "git_blob_sha": "f3211e63af996decb3b61e9df7cce98d7cdfe7fe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7c91c766406816cccff26c470a5fc3dca33682d4f25313edc14f98ae5e77c9fb"
+  },
+  {
+   "path": "hardware/pictures/soldered_display.jpg",
+   "bytes": 130982,
+   "git_blob_sha": "cac989a4638118ae2b26486041fdbc8bc022bbfb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d65cf51bcda3d030b74d35a5fa86ced36234815d85be6108e1db00acc80ffc5d"
+  },
+  {
+   "path": "hardware/pictures/speaker_original.jpg",
+   "bytes": 237452,
+   "git_blob_sha": "6f331ae78bd746adef621c364260bad0cec26a53",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "987b79ed64460cc262081e1dd73e7d444e7cfff5c3bcd1fc98fd5313a2904b43"
+  },
+  {
+   "path": "hardware/pictures/speaker_preparation.jpg",
+   "bytes": 311714,
+   "git_blob_sha": "65ad05b4dfda16602af6592cb0af99aa984f919d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e2492a40cb77afa27587f7b1752a1ab80039820edb6c78f0d97a4745b073cbd"
+  },
+  {
+   "path": "hardware/pictures/speaker_with_connector.jpg",
+   "bytes": 253894,
+   "git_blob_sha": "a9cd6d68c2d2a43f7665af40feddceae68323e9b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b0f471de37c745d695db2fd8109393d363b3d1f44d1918eaac412f3baa723c3d"
+  },
+  {
+   "path": "hardware/pictures/speakers_on_cover.jpg",
+   "bytes": 462233,
+   "git_blob_sha": "8f8076bea6c6eae2d5bcb3dc823d16540522c565",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b2daac331e237dd406bde59816667b42e1716bc03adb720675be963003af9ce4"
+  },
+  {
+   "path": "lib/DF_player/DF_player.cpp",
+   "bytes": 6278,
+   "git_blob_sha": "ec315a15e45238584b45356fb4a5be84cb0be8b2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a50814a2a5fafd6e2c60645c1819b91ccb83752699eb75c008e52a2efb15a21"
+  },
+  {
+   "path": "lib/DF_player/DF_player.hpp",
+   "bytes": 1842,
+   "git_blob_sha": "7f6f9ab4907982301c678b18f9b981caedd2933b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f2b16fa2802eaf92d7f4a373c0e570a0ed99693d88fcc8dcfb490193a8925381"
+  },
+  {
+   "path": "lib/rotary_encoder/rotary_encoder.cpp",
+   "bytes": 5887,
+   "git_blob_sha": "a703c09d2ac3917dc1919e210c5e1513b048d3e1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6f4530e574e092465244af1d0a45393053a5c987fa20d840c022dad3eccf5371"
+  },
+  {
+   "path": "lib/rotary_encoder/rotary_encoder.hpp",
+   "bytes": 2031,
+   "git_blob_sha": "5ca138138070223a468ca238a7bece312acee90c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ac78f3f2071d82e61b83a1759d43cee6a0e73154ce8909790accbfdbf93324e6"
+  },
+  {
+   "path": "platformio.ini",
+   "bytes": 718,
+   "git_blob_sha": "6beb237ae810089deb488e82016677516081d4e4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c5e9848c89370aeccfe6eaacd58ae7152a4a5235ac0068b7eeabb9d305bad82a"
+  },
+  {
+   "path": "sdkconfig.seeed_xiao_esp32c3",
+   "bytes": 63885,
+   "git_blob_sha": "e28946316fc70eea4d2b97de0d04bffeec849722",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1bedcf1a9dacaf6ffa5e521c7f69fee095b8731a1d3ddf2e7785971eb3a86d2d"
+  },
+  {
+   "path": "src/Antonio_Light16pt7b.h",
+   "bytes": 5413,
+   "git_blob_sha": "890cc2cbf54e51d8b0c81c3811c0e5707d82f7f0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1afb1a62e3b793ba887eed3c0b54f2f3f81c6f82451d8d3db4ec0ccedcadc0e9"
+  },
+  {
+   "path": "src/Antonio_Regular26pt7b.h",
+   "bytes": 24374,
+   "git_blob_sha": "71ecf657c6c3a32fd31229650a3076038a69b9fa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eebda4ef81b5fa657e9c18d3b7bbcf52c8332e99e82d1cf1b47bc2ecb2de44f7"
+  },
+  {
+   "path": "src/Antonio_SemiBold75pt7b.h",
+   "bytes": 50076,
+   "git_blob_sha": "eed2652cc4cb6b6a7848b2934f49f9dd44305e17",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1fec76fcd8e7304790a1206a3e92db34df12d3ec31be5dbc698217285036fd76"
+  },
+  {
+   "path": "src/CMakeLists.txt",
+   "bytes": 199,
+   "git_blob_sha": "483bc0cfc50a380fbdaa854f4538109090940fa7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f10b42cd76c1c5183bb1d093d72f5ab6695154f1d8516ccc73d2ac1f2b74b083"
+  },
+  {
+   "path": "src/clock_common.hpp",
+   "bytes": 958,
+   "git_blob_sha": "5c73f2aa1fc57403b89b544a8c2345a0b3682d58",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb2fd7b19cb70808c5f18fcf5b24ce85b9ae7461f23a1303316b911ebcb98f61"
+  },
+  {
+   "path": "src/clock_machine.cpp",
+   "bytes": 6490,
+   "git_blob_sha": "7bf912bd4af01a765a5ea10d514bebf0e097debf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c3d1ac4cb2b62b906b5871563455ed3f95dcb75f3cb4f319e1608931fdd8edb2"
+  },
+  {
+   "path": "src/clock_machine.hpp",
+   "bytes": 2114,
+   "git_blob_sha": "791380cee181e8f698c5b7650820d7d5b8947180",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "97cacabbfdb60ee666bf3dbfd202f31be0547aa013d2a987d88ead6305359ec4"
+  },
+  {
+   "path": "src/clock_machine_states.cpp",
+   "bytes": 12495,
+   "git_blob_sha": "f452c6d7b3ccc5816ec1f28fc87ad54182391368",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3708de7347dce422757b8480910356746d35cd6225f0613997836c8d79ecd4fa"
+  },
+  {
+   "path": "src/clock_machine_states.hpp",
+   "bytes": 4127,
+   "git_blob_sha": "e69e0796c482f8fe1a0b35b420de68d9d3c3629f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9db9119428481c2bcdb1400b5e0fa1ce2fa696fa9869fb4150fd3cf0b02ae272"
+  },
+  {
+   "path": "src/display.cpp",
+   "bytes": 12118,
+   "git_blob_sha": "c00bb7beac952b607cbf09799c92dc9b87a174a5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e787b92995a539c01842ee8b2ab87508105808ba55d942e1a22b34a6d3ea9ff7"
+  },
+  {
+   "path": "src/display.hpp",
+   "bytes": 2151,
+   "git_blob_sha": "0e5b0dea4e041e4e29b4481c22bb3a18f0ba2838",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f500aa79bd8411110e28c609e55fbb2c1d746c643203d018ea733d5b6676ae3d"
+  },
+  {
+   "path": "src/lgfx_ili9341.hpp",
+   "bytes": 3185,
+   "git_blob_sha": "beef3cdb6c2a999c5ee074c746e80b73bd49642b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dbc8dd9147df3643a246b2a5ebcbb5e4dc0c13dd5e53e673a69e89437274d2bc"
+  },
+  {
+   "path": "src/main.cpp",
+   "bytes": 1697,
+   "git_blob_sha": "c96b2a565ff64e413af7d0066908140889060b8d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c2829bad87eef0232b0caf668883d56b2f4fc399bf21a7ae3cc4ed6e893337c8"
+  },
+  {
+   "path": "src/mqtt_config.hpp",
+   "bytes": 391,
+   "git_blob_sha": "b2ab6c946715094bbf66ff519e26f9d83a3d3e4a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "746d79c735416d9dac15ce84112b9f8ad6e5da1a297231814653ac7122d61c31"
+  },
+  {
+   "path": "src/wifi_time.cpp",
+   "bytes": 8723,
+   "git_blob_sha": "60642366b69f23708eac37393d5a3487d67b3bd7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "77c417f966003ff300b1c584a0cf4fc62ecea6bed19f1317cd05cbb1d0562170"
+  },
+  {
+   "path": "src/wifi_time.hpp",
+   "bytes": 1804,
+   "git_blob_sha": "475f0b2eb7e37e93540d536d1335a04496fda104",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e8b4c2280a7ed9a0498cbd9e93b664e7209d3e6ec295160a5ba4d3177e7d7483"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [],
+ "excluded_reason": null
+}
