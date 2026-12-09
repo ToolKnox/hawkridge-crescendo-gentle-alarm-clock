@@ -95,6 +95,8 @@ Steps:
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-crescendo-gentle-alarm-clock/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=crescendo-gentle-alarm-clock)
 - [Bill of Material (PDF)](docs/Crescendo%20Gentle%20Wake-Up%20Alarm%20Clock%20%28ESP32-C3%29%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Crescendo%20Gentle%20Wake-Up%20Alarm%20Clock%20%28ESP32-C3%29%20-%20remix%20-%20Build%20Guide.pdf)
 
